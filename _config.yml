@@ -1,0 +1,13 @@
+title: "Idlecast: PokeIdle com várias contas e pontos das lives"
+description: "App gratuito para Windows: jogue PokeIdle com até 4 contas ao mesmo tempo e junte pontos de canal das lives da Twitch e da Kick, com resgate dos boosts do jogo e atualização automática."
+lang: pt-BR
+logo: /img/idlecast.png
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /img/idlecast.png
