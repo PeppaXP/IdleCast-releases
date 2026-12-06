@@ -24,7 +24,7 @@ Baixe o `Idlecast-Setup-<versão>.exe`, abra e escolha a pasta. Depois de instal
 - Players leves, mudos, na menor qualidade e sem anúncios, que continuam tocando com a janela minimizada.
 - Saldo de pontos de canal de todos os canais, baú de bônus da Twitch e **resgate dos boosts do PokeIdle** (XP, captura, shiny), manual ou automático.
 
-![Painel de lives do Idlecast](img/painel-lives.jpg)
+![Painel de lives do Idlecast](img/painel-1440.webp)
 
 ## Perguntas frequentes
 
