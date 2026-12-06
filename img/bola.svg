@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="20 14 220 220">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4b3bb8"/>
+      <stop offset="1" stop-color="#1d1a5c"/>
+    </linearGradient>
+    <pattern id="check" width="32" height="32" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#ffffff" fill-opacity=".05"/>
+      <rect x="16" y="16" width="16" height="16" fill="#ffffff" fill-opacity=".05"/>
+    </pattern>
+    <linearGradient id="top" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7d97ff"/>
+      <stop offset="1" stop-color="#3357e3"/>
+    </linearGradient>
+    <linearGradient id="bottom" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#c9d2f2"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe680"/>
+      <stop offset="1" stop-color="#f5b81c"/>
+    </linearGradient>
+    <clipPath id="ball"><circle cx="118" cy="138" r="78"/></clipPath>
+  </defs>
+
+  <!-- sinal de transmissão: as lives -->
+  <path d="M180 58 A50 50 0 0 1 208 86" fill="none" stroke="#120f3d" stroke-width="17" stroke-linecap="round"/>
+  <path d="M178 32 A76 76 0 0 1 226 78" fill="none" stroke="#120f3d" stroke-width="17" stroke-linecap="round"/>
+  <path d="M180 58 A50 50 0 0 1 208 86" fill="none" stroke="url(#gold)" stroke-width="10" stroke-linecap="round"/>
+  <path d="M178 32 A76 76 0 0 1 226 78" fill="none" stroke="url(#gold)" stroke-width="10" stroke-linecap="round"/>
+
+  <!-- a bola, nas cores do PokeIdle -->
+  <circle cx="118" cy="138" r="84" fill="#120f3d"/>
+  <g clip-path="url(#ball)">
+    <rect x="30" y="50" width="180" height="88" fill="url(#top)"/>
+    <rect x="30" y="138" width="180" height="90" fill="url(#bottom)"/>
+    <!-- faixas douradas laterais -->
+    <path d="M40 100 Q54 76 76 64 L84 80 Q66 92 56 110 Z" fill="url(#gold)" stroke="#120f3d" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M196 100 Q182 76 160 64 L152 80 Q170 92 180 110 Z" fill="url(#gold)" stroke="#120f3d" stroke-width="4" stroke-linejoin="round"/>
+    <!-- brilho -->
+    <ellipse cx="84" cy="92" rx="20" ry="11" transform="rotate(-28 84 92)" fill="#ffffff" fill-opacity=".45"/>
+    <rect x="30" y="128" width="180" height="20" fill="#120f3d"/>
+  </g>
+  <!-- botão central com o play -->
+  <circle cx="118" cy="138" r="30" fill="#120f3d"/>
+  <circle cx="118" cy="138" r="22" fill="url(#bottom)"/>
+  <path d="M111.5 126.5 Q108 124.5 108 128.5 V147.5 Q108 151.5 111.5 149.5 L129 140.5 Q132.5 138 129 135.5 Z" fill="url(#gold)" stroke="#120f3d" stroke-width="3" stroke-linejoin="round"/>
+</svg>
