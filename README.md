@@ -35,10 +35,10 @@ Sim.
 O aviso aparece porque o app ainda não tem assinatura digital paga. Clique em **Mais informações → Executar assim mesmo**. O app não pede nem guarda suas senhas: o login é feito nas páginas oficiais, e tudo fica só no seu computador.
 
 **Como entro no jogo?**
-Com **e-mail e senha** ou com **Discord**. O Google não permite login dentro de apps. Se sua conta do PokeIdle é do Google, passe ela para e-mail e senha pelo navegador: entre no jogo com o Google, vá em Configurações → Minha Conta → **Trocar e-mail**, informe um e-mail **diferente** do atual (o mesmo não é aceito) e crie uma senha. Depois de confirmar nos dois e-mails, a conta passa a entrar com o e-mail novo e a senha, e não mais pelo Google.
+Com **e-mail e senha** ou **Discord**, direto no app. Com o **Google**, clique em **Login com Google**: o app abre o Chrome (ou o Edge) numa janela à parte, porque o Google não permite login dentro de apps. Entre lá e, assim que o jogo aparecer logado, a janela fecha sozinha e a conta abre logada no app.
 
 **Preciso estar logado na Twitch e na Kick?**
-Sim, para ganhar pontos de canal. O login é feito dentro do app, nas páginas oficiais.
+Sim, para ganhar pontos de canal. Ao abrir as Lives sem login, o app pede para entrar: o login abre no navegador (com senha, Google, Amazon ou Apple) e a janela fecha sozinha quando você entra.
 
 **Como atualizo?**
 Não precisa fazer nada. O app procura versão nova ao abrir, baixa sozinho e pergunta se quer reiniciar para atualizar.
