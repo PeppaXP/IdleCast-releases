@@ -4,7 +4,7 @@
 
 **Idlecast** é um app gratuito para Windows que deixa você jogar o **[PokeIdle](https://pokeidle.io)** com **até 4 contas ao mesmo tempo**, numa janela só, e acompanhar as **lives da Twitch e da Kick** que dão bônus no jogo, juntando e resgatando os **pontos de canal** sozinho.
 
-### [⬇ Baixar o Idlecast para Windows](https://github.com/PeppaXP/IdleCast-releases/releases/latest)
+### [⬇ Baixar o Idlecast para Windows](https://github.com/idlecast/IdleCast-releases/releases/latest)
 
 Baixe o `Idlecast-Setup-<versão>.exe`, abra e escolha a pasta. Depois de instalado, o app **se atualiza sozinho**.
 
@@ -52,4 +52,4 @@ O Idlecast não é oficial e não tem ligação com o PokeIdle, a Twitch ou a Ki
 
 ---
 
-**English:** Idlecast is a free Windows app to play PokeIdle with up to 4 accounts at once and earn Twitch and Kick channel points from the streams that give in-game bonuses. [Download](https://github.com/PeppaXP/IdleCast-releases/releases/latest).
+**English:** Idlecast is a free Windows app to play PokeIdle with up to 4 accounts at once and earn Twitch and Kick channel points from the streams that give in-game bonuses. [Download](https://github.com/idlecast/IdleCast-releases/releases/latest).
